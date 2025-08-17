@@ -10,11 +10,30 @@
 *.db
 *.db.bak*
 
+# Binnary
+*.so
+*.dll
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 
+# New dev path
+# setting/config files
+src/config/
+src/config.py
+
+# song data
+src/database/songs/
+src/database/bundle/
+
+!src/database/bundle/README.md
+
+# backup
+src/database/backup/
+
+# Old main path
 # setting/config files
 latest version/config/
 latest version/config.py

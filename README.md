@@ -1,14 +1,14 @@
 # Arcaea-server
 
-一个微型的 Arcaea 本地服务器  A small local server for Arcaea
+一个微型的 Arcaea 本地服务器 A small local server for Arcaea
 
 ## 简介 Introduction
 
-这是基于 Python 以及 Flask 的微型本地 Arcaea 服务器，可以模拟游戏的主要功能。这可能是我第一次写这种大程序，若有不妥之处，敬请谅解。  
+这是基于 Python 以及 Flask 的微型本地 Arcaea 服务器，可以模拟游戏的主要功能。这可能是我第一次写这种大程序，若有不妥之处，敬请谅解。
 
-本程序主要用于学习研究，不得用于任何商业行为，否则后果自负，这不是强制要求，只是一个提醒与警告。  
+本程序主要用于学习研究，不得用于任何商业行为，否则后果自负，这不是强制要求，只是一个提醒与警告。
 
-This is a small local Arcaea server based on Python and Flask, which can simulate the main functions of the game. This may be the first time I have written such a large program. Please understand if there is something wrong with it.  
+This is a small local Arcaea server based on Python and Flask, which can simulate the main functions of the game. This may be the first time I have written such a large program. Please understand if there is something wrong with it.
 
 This procedure is mainly used for study and research, and shall not be used for any commercial activities, otherwise the consequences will be borne by oneself. This is not a mandatory requirement, just a reminder and warning.
 
@@ -77,7 +77,7 @@ It is just so interesting. What it can do is under exploration.
 
 [这里 Here](https://github.com/Lost-MSth/Arcaea-server/releases)
 
-[Arcaea-CN official](https://arcaea.lowiro.com/zh)  
+[Arcaea-CN official](https://arcaea.lowiro.com/zh)
 
 ## 更新日志 Update log
 
@@ -125,7 +125,7 @@ It is just so interesting. What it can do is under exploration.
 : 项目文档 Project documentation
 
 [Arcaea-Bundler](https://github.com/Lost-MSth/Arcaea-Bundler)
-: 用于生成和解包内容捆绑包  Used to pack or unpack content bundles
+: 用于生成和解包内容捆绑包 Used to pack or unpack content bundles
 
 [Arcaea-Server-Frontend](https://github.com/Lost-MSth/arcaea_server_frontend)
 : In building
@@ -134,7 +134,7 @@ It is just so interesting. What it can do is under exploration.
 
 <!--
 ### 环境搭建 Environment construction
-[中文](https://github.com/Lost-MSth/Arcaea-server/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)  
+[中文](https://github.com/Lost-MSth/Arcaea-server/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 [English](https://github.com/Lost-MSth/Arcaea-server/wiki/Environment-construction)
 -->
 
@@ -172,8 +172,8 @@ It is just so interesting. What it can do is under exploration.
 ## 支持一下 Support me
 
 生活不易。 Life is not easy.  
-[支付宝 Alipay](https://github.com/Lost-MSth/Arcaea-server/blob/master/pic/Alipay.jpg)  
-[微信 WeChat](https://github.com/Lost-MSth/Arcaea-server/blob/master/pic/WeChat.png)
+[支付宝 Alipay](media/Alipay.jpg)  
+[微信 WeChat](media/WeChat.png)
 
 ## 使用许可 Use license
 
